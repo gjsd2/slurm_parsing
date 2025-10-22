@@ -7,7 +7,7 @@ from string import zfill
 import logging
 
 #global value for local slurm location.
-slurm_path='/cm/shared/apps/slurm/current'
+slurm_path='/apps/slurm/current'
 
 def _makeFloat(s):
     '''Helper function for wrapping types into floats.'''
