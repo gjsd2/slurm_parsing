@@ -276,7 +276,7 @@ def nodeListParser(s):
     return originalparts+extraparts
 
 def _numberChunker(numlist):
-    '''???'''
+    '''Slurm produces chunked ranges of nodes. Convert these ranges into a list of list of node numbers.'''
     numlist.sort()
     out=[]
     for n in numlist:
